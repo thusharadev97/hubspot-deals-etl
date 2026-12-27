@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.env.backup.*
+
+# Local state and backups
+.backups/
+data/
+.dlt/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
